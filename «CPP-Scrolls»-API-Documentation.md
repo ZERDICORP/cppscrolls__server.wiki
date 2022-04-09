@@ -1,5 +1,3 @@
-# «CPP Scrolls» API Documentation
-
 > ##### Root: [http://188.187.188.37:8080/api/](http://188.187.188.37:8080/api/)
 
 # 🎭 Status List
