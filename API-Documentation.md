@@ -2,51 +2,6 @@
 
 ##### Root: [http://188.187.188.37:8080/api/](http://188.187.188.37:8080/api/)
 
-## Docs map
-
-*   ##### 🎭 [Status List](#status-list)
-
-*   ##### 🎯 Endpoints
-
-    *   ###### 🟢 [Sign Up](#sign-up)
-
-    *   ###### 🟢 [Confirm user](#confirm-user)
-
-    *   ###### 🟢 [Sign In](#sign-in)
-
-    *   ###### 🟢 [Update profile](#update-nickname)
-
-    *   ###### 🟢 [Update profile](#update-bio)
-
-    *   ###### 🟢 [Update profile](#update-password)
-
-    *   ###### 🟢 [Update profile image](#update-profile-image)
-    
-    *   ###### 🟢 [Get user](#get-user)
-    
-    *   ###### 🟢 [Delete account](#delete-account)
-
-    *   ###### 🟢 [Rating](#rating)
-    
-    *   ###### 🟢 [Get random scroll](#get-random-scroll)
-    
-    *   ###### 🟢 [Get scroll](#get-scroll)
-    
-    *   ###### 🟢 [Solve scroll](#solve-scroll)
-
-    *   ###### 🟢 [Bad mark](#bad-mark)
-
-    *   ###### 🟢 [Get scrolls](#get-scrolls)
-
-    *   ###### 🟢 [Create scroll](#create-scroll)
-
-    *   ###### 🟢 [Update scroll](#update-scroll)
-
-    *   ###### 🟢 [Delete scroll](#delete-scroll)
-    
-    *   ###### 🟢 [Get topics](#get-topics)
-
-* * *
 ## Status List
 ```
 0 | OK
