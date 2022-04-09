@@ -2,7 +2,7 @@
 
 > ##### Root: [http://188.187.188.37:8080/api/](http://188.187.188.37:8080/api/)
 
-## Status List
+## 🎭 Status List
 ```
 0 | OK
 1 | INVALID_REQUEST
@@ -37,8 +37,8 @@
 30 | NOTHING_TO_CHANGE
 31 | PROGRAM_IS_ALREADY_RUNNING
 ```
-* * *
 
+# 🎯 Endpoints
 ## Sign Up
 
 🟢 `POST /signup`
