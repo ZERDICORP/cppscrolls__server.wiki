@@ -55,7 +55,7 @@
 }
 ```
 
-## Confirm action
+## Email confirmation events
 
 🟢 `PUT /user/confirm`  
 🟢 `PUT /user/delete/confirm`  
