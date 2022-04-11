@@ -38,9 +38,9 @@
 
 # 🎯 Endpoints
 
-## GET | Get user
+## 🟢 GET | Get user
 
-🟢 `GET /user/<user_id:string>`
+`/user/<user_id:string>`
 ```
 # Response
 {
@@ -56,10 +56,10 @@
 }
 ```
 
-## GET | Get topics
+## 🟢 GET | Get topics
 
-🟢 `GET /topics/<side>/<page>` </br>
-🟢 `GET /matched_topics/<pattern>`
+`/topics/<side>/<page>`  
+`/matched_topics/<pattern>`
 ```
 # Response
 {
@@ -70,9 +70,9 @@
 }
 ```
 
-## GET | Rating
+## 🟢 GET | Rating
 
-🟢 `GET /rating`
+`/rating`
 ```
 # Response
 {
@@ -90,9 +90,9 @@
 }
 ```
 
-## GET | Get random scroll
+## 🟢 GET | Get random scroll
 
-🟢 `GET /<side:int>/scroll`
+`/<side:int>/scroll`
 ```
 # Response
 {
@@ -101,9 +101,9 @@
 }
 ```
 
-## GET | Get scroll
+## 🟢 GET | Get scroll
    
-🟢 `GET /scroll/<scroll_id:string>`
+`/scroll/<scroll_id:string>`
 ```
 # Response
 {
@@ -128,11 +128,11 @@
 }
 ```
 
-## GET | Get scrolls
+## 🟢 GET | Get scrolls
 
-:green_circle: `GET /scrolls/<side:int>/<topic:string>/<page:int>` </br>
-:green_circle: `GET /user/<user_id:string>/scrolls/<page:int>` </br>
-:green_circle: `GET /user/history/<page:int>`
+`/scrolls/<side:int>/<topic:string>/<page:int>`  
+`/user/<user_id:string>/scrolls/<page:int>`  
+`/user/history/<page:int>`
 ```
 # Response
 {
@@ -153,9 +153,9 @@
 }
 ```
 
-## POST | Sign Up
+## :yellow_circle: POST | Sign Up
 
-🟢 `POST /signup`
+`/signup`
 ```
 # Request
 {
@@ -171,9 +171,9 @@
 }
 ```
 
-## POST | Sign In
+## :yellow_circle: POST | Sign In
 
-🟢 `POST /signin`
+`/signin`
 ```
 # Request
 {
@@ -189,9 +189,9 @@
 }
 ```
 
-## POST | Solve scroll
+## :yellow_circle: POST | Solve scroll
 ```
-🟢 `POST /solve`
+`/solve`
 
 # Request
 {
@@ -208,9 +208,9 @@
 }
 ```
 
-## POST | Bad mark
+## :yellow_circle: POST | Bad mark
 
-:green_circle: `POST /bad_mark`
+`/bad_mark`
 ```        
 # Request
 {
@@ -223,9 +223,9 @@
 }
 ```
 
-## POST | Create scroll
+## :yellow_circle: POST | Create scroll
 
-🟢 `POST /scroll`
+`/scroll`
 ```
 # Request
 {
@@ -245,11 +245,11 @@
 }
 ```
 
-## PUT | Email confirmation events
+## :large_blue_circle: PUT | Email confirmation events
 
-🟢 `PUT /user/confirm`  
-🟢 `PUT /user/delete/confirm`  
-🟢 `PUT /user/password_update/confirm`
+`/user/confirm`  
+`/user/delete/confirm`  
+`/user/password_update/confirm`
 ```
 # Request
 {
@@ -263,9 +263,9 @@
 }
 ```
 
-## PUT | Update nickname
+## :large_blue_circle: PUT | Update nickname
 
-🟢 `PUT /user`
+`/user`
 ```
 # Request
 {
@@ -278,9 +278,9 @@
 }
 ```
 
-## PUT | Update bio
+## :large_blue_circle: PUT | Update bio
 
-🟢 `PUT /user`
+`/user`
 ```
 # Request
 {
@@ -293,9 +293,9 @@
 }
 ```
 
-## PUT | Update password
+## :large_blue_circle: PUT | Update password
 
-🟢 `PUT /user`
+`/user`
 ```
 # Request
 {
@@ -309,9 +309,9 @@
 }
 ```
 
-## PUT | Update profile image
+## :large_blue_circle: PUT | Update profile image
 
-🟢 `PUT /user/image`
+`/user/image`
 ```
 # Request
 <image:binary>
@@ -322,9 +322,9 @@
 }
 ```
 
-## PUT | Update scroll
+## :large_blue_circle: PUT | Update scroll
 
-🟢 `PUT /scroll`
+`/scroll`
 ```
 # Request
 {
@@ -344,9 +344,9 @@
 }
 ```
 
-## DELETE | Delete account
+## :red_circle: DELETE | Delete account
 
-🟢 `DELETE /user`
+`/user`
 ```
 # Request
 {
@@ -359,9 +359,9 @@
 }
 ```
 
-## DELETE | Delete scroll
+## :red_circle: DELETE | Delete scroll
 
-🟢 `DELETE /scroll`
+`/scroll`
 ```
 # Request
 {
