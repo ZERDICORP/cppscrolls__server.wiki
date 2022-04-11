@@ -55,9 +55,11 @@
 }
 ```
 
-## Confirm user
+## Confirm action
 
-🟢 `POST /user/confirm`
+🟢 `PUT /user/confirm`
+🟢 `PUT /user/delete/confirm`
+🟢 `PUT /user/password_update/confirm`
 ```
 # Request
 {
@@ -68,21 +70,6 @@
 {
   "status": <int>,
   "side": <int>
-}
-```
-
-## Confirm account deletion
-
-🟢 `PUT /user/delete/confirm`
-```
-# Request
-{
-  "token": <string>
-}
-
-# Response
-{
-  "status": <int>
 }
 ```
 
