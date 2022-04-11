@@ -37,120 +37,8 @@
 ```
 
 # 🎯 Endpoints
-## Sign Up
 
-🟢 `POST /signup`
-```
-# Request
-{
-  "nickname": <string>,
-  "email": <string>,
-  "password": <string>,
-  "side": <int>
-}
-
-# Response
-{
-  "status": <int>
-}
-```
-
-## Email confirmation events
-
-🟢 `PUT /user/confirm`  
-🟢 `PUT /user/delete/confirm`  
-🟢 `PUT /user/password_update/confirm`
-```
-# Request
-{
-  "token": <string>
-}
-
-# Response
-{
-  "status": <int>,
-  "side": <int>
-}
-```
-
-## Sign In
-
-🟢 `POST /signin`
-```
-# Request
-{
-  "login": <string>,
-  "password": <string>
-}
-
-# Response
-{
-  "status": <int>,
-  "token": <string>,
-  "uid": <string>
-}
-```
-
-## Update nickname
-
-🟢 `PUT /user`
-```
-# Request
-{
-  "nickname": <string>
-}
-
-# Response
-{
-  "status": <int>
-}
-```
-
-## Update bio
-
-🟢 `PUT /user`
-```
-# Request
-{
-  "bio": <string>
-}
-
-# Response
-{
-  "status": <int>
-}
-```
-
-## Update password
-
-🟢 `PUT /user`
-```
-# Request
-{
-  "password": <string>,
-  "new_password": <string>
-}
-
-# Response
-{
-  "status": <int>
-}
-```
-
-## Update profile image
-
-🟢 `PUT /user/image`
-```
-# Request
-<image:binary>
-
-# Response
-{
-  "status": <int>
-}
-```
-
-## Get user
+## GET | Get user
 
 🟢 `GET /user/<user_id:string>`
 ```
@@ -168,22 +56,21 @@
 }
 ```
 
-## Delete account
+## GET | Get topics
 
-🟢 `DELETE /user`
+🟢 `GET /topics/<side>/<page>` </br>
+🟢 `GET /matched_topics/<pattern>`
 ```
-# Request
-{
-  "password": <string>
-}
-
 # Response
 {
-  "status": <int>
+  "status": <int>,
+  "topics": [
+     <string>
+  ]
 }
 ```
 
-## Rating
+## GET | Rating
 
 🟢 `GET /rating`
 ```
@@ -203,7 +90,7 @@
 }
 ```
 
-## Get random scroll
+## GET | Get random scroll
 
 🟢 `GET /<side:int>/scroll`
 ```
@@ -214,7 +101,7 @@
 }
 ```
 
-## Get scroll
+## GET | Get scroll
    
 🟢 `GET /scroll/<scroll_id:string>`
 ```
@@ -241,41 +128,7 @@
 }
 ```
 
-## Solve scroll
-```
-🟢 `POST /solve`
-
-# Request
-{
-  "scroll_id": <string>,
-  "solution": <string>
-}
-
-# Response
-{
-  "status": <int>,
-  "error": <boolean>,
-  "output": <string>,
-  "time": <int>
-}
-```
-
-## Bad mark
-
-:green_circle: `POST /bad_mark`
-```        
-# Request
-{
-  "scroll_id": <string>
-}
-
-# Response
-{
-  "status": <int>
-}
-```
-
-## Get scrolls
+## GET | Get scrolls
 
 :green_circle: `GET /scrolls/<side:int>/<topic:string>/<page:int>` </br>
 :green_circle: `GET /user/<user_id:string>/scrolls/<page:int>` </br>
@@ -300,7 +153,77 @@
 }
 ```
 
-## Create scroll
+## POST | Sign Up
+
+🟢 `POST /signup`
+```
+# Request
+{
+  "nickname": <string>,
+  "email": <string>,
+  "password": <string>,
+  "side": <int>
+}
+
+# Response
+{
+  "status": <int>
+}
+```
+
+## POST | Sign In
+
+🟢 `POST /signin`
+```
+# Request
+{
+  "login": <string>,
+  "password": <string>
+}
+
+# Response
+{
+  "status": <int>,
+  "token": <string>,
+  "uid": <string>
+}
+```
+
+## POST | Solve scroll
+```
+🟢 `POST /solve`
+
+# Request
+{
+  "scroll_id": <string>,
+  "solution": <string>
+}
+
+# Response
+{
+  "status": <int>,
+  "error": <boolean>,
+  "output": <string>,
+  "time": <int>
+}
+```
+
+## POST | Bad mark
+
+:green_circle: `POST /bad_mark`
+```        
+# Request
+{
+  "scroll_id": <string>
+}
+
+# Response
+{
+  "status": <int>
+}
+```
+
+## POST | Create scroll
 
 🟢 `POST /scroll`
 ```
@@ -322,7 +245,84 @@
 }
 ```
 
-## Update scroll
+## PUT | Email confirmation events
+
+🟢 `PUT /user/confirm`  
+🟢 `PUT /user/delete/confirm`  
+🟢 `PUT /user/password_update/confirm`
+```
+# Request
+{
+  "token": <string>
+}
+
+# Response
+{
+  "status": <int>,
+  "side": <int>
+}
+```
+
+## PUT | Update nickname
+
+🟢 `PUT /user`
+```
+# Request
+{
+  "nickname": <string>
+}
+
+# Response
+{
+  "status": <int>
+}
+```
+
+## PUT | Update bio
+
+🟢 `PUT /user`
+```
+# Request
+{
+  "bio": <string>
+}
+
+# Response
+{
+  "status": <int>
+}
+```
+
+## PUT | Update password
+
+🟢 `PUT /user`
+```
+# Request
+{
+  "password": <string>,
+  "new_password": <string>
+}
+
+# Response
+{
+  "status": <int>
+}
+```
+
+## PUT | Update profile image
+
+🟢 `PUT /user/image`
+```
+# Request
+<image:binary>
+
+# Response
+{
+  "status": <int>
+}
+```
+
+## PUT | Update scroll
 
 🟢 `PUT /scroll`
 ```
@@ -344,7 +344,22 @@
 }
 ```
 
-## Delete scroll
+## DELETE | Delete account
+
+🟢 `DELETE /user`
+```
+# Request
+{
+  "password": <string>
+}
+
+# Response
+{
+  "status": <int>
+}
+```
+
+## DELETE | Delete scroll
 
 🟢 `DELETE /scroll`
 ```
@@ -356,19 +371,5 @@
 # Response
 {
    "status": <int>
-}
-```
-
-## Get topics
-
-🟢 `GET /topics/<side>/<page>` </br>
-🟢 `GET /matched_topics/<pattern>`
-```
-# Response
-{
-  "status": <int>,
-  "topics": [
-     <string>
-  ]
 }
 ```
