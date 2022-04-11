@@ -71,6 +71,21 @@
 }
 ```
 
+## Confirm account deletion
+
+🟢 `PUT /user/delete/confirm`
+```
+# Request
+{
+  "token": <string>
+}
+
+# Response
+{
+  "status": <int>
+}
+```
+
 ## Sign In
 
 🟢 `POST /signin`
