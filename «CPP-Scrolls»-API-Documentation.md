@@ -57,8 +57,8 @@
 
 ## Confirm action
 
-🟢 `PUT /user/confirm`
-🟢 `PUT /user/delete/confirm`
+🟢 `PUT /user/confirm`  
+🟢 `PUT /user/delete/confirm`  
 🟢 `PUT /user/password_update/confirm`
 ```
 # Request
