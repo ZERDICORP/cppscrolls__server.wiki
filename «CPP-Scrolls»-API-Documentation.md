@@ -245,7 +245,7 @@
 }
 ```
 
-## 🔵 PUT | Email confirmation events
+## 🔵 PUT | Confirmation events
 
 `/user/confirm`  
 `/user/delete/confirm`  
