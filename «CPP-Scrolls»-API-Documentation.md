@@ -153,7 +153,7 @@
 }
 ```
 
-## :yellow_circle: POST | Sign Up
+## 🟡 POST | Sign Up
 
 `/signup`
 ```
@@ -171,7 +171,7 @@
 }
 ```
 
-## :yellow_circle: POST | Sign In
+## 🟡 POST | Sign In
 
 `/signin`
 ```
@@ -189,7 +189,7 @@
 }
 ```
 
-## :yellow_circle: POST | Solve scroll
+## 🟡 POST | Solve scroll
 ```
 `/solve`
 
@@ -208,7 +208,7 @@
 }
 ```
 
-## :yellow_circle: POST | Bad mark
+## 🟡 POST | Bad mark
 
 `/bad_mark`
 ```        
@@ -223,7 +223,7 @@
 }
 ```
 
-## :yellow_circle: POST | Create scroll
+## 🟡 POST | Create scroll
 
 `/scroll`
 ```
@@ -245,7 +245,7 @@
 }
 ```
 
-## :large_blue_circle: PUT | Email confirmation events
+## 🔵 PUT | Email confirmation events
 
 `/user/confirm`  
 `/user/delete/confirm`  
@@ -263,7 +263,7 @@
 }
 ```
 
-## :large_blue_circle: PUT | Update nickname
+## 🔵 PUT | Update nickname
 
 `/user`
 ```
@@ -278,7 +278,7 @@
 }
 ```
 
-## :large_blue_circle: PUT | Update bio
+## 🔵 PUT | Update bio
 
 `/user`
 ```
@@ -293,7 +293,7 @@
 }
 ```
 
-## :large_blue_circle: PUT | Update password
+## 🔵 PUT | Update password
 
 `/user`
 ```
@@ -309,7 +309,7 @@
 }
 ```
 
-## :large_blue_circle: PUT | Update profile image
+## 🔵 PUT | Update profile image
 
 `/user/image`
 ```
@@ -322,7 +322,7 @@
 }
 ```
 
-## :large_blue_circle: PUT | Update scroll
+## 🔵 PUT | Update scroll
 
 `/scroll`
 ```
@@ -344,7 +344,7 @@
 }
 ```
 
-## :red_circle: DELETE | Delete account
+## 🔴 DELETE | Delete account
 
 `/user`
 ```
@@ -359,7 +359,7 @@
 }
 ```
 
-## :red_circle: DELETE | Delete scroll
+## 🔴 DELETE | Delete scroll
 
 `/scroll`
 ```
