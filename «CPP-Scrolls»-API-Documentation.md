@@ -58,8 +58,8 @@
 
 ## 🟢 GET | Get topics
 
-`/topics/<side>/<page>`  
-`/matched_topics/<pattern>`
+`/topics/<side:int>/<page:int>`  
+`/matched_topics/<pattern:string>`
 ```
 # Response
 {
