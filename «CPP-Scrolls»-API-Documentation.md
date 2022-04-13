@@ -265,7 +265,7 @@
 
 ## 🔵 PUT | Update nickname
 
-`/user`
+`/user/nickname`
 ```
 # Request
 {
@@ -280,7 +280,7 @@
 
 ## 🔵 PUT | Update bio
 
-`/user`
+`/user/bio`
 ```
 # Request
 {
@@ -295,7 +295,7 @@
 
 ## 🔵 PUT | Update password
 
-`/user`
+`/user/password`
 ```
 # Request
 {
